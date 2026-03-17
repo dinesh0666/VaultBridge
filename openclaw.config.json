@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "vaultbridge": {
+      "command": "node",
+      "args": ["src/index.js"],
+      "cwd": "/path/to/vaultbridge",
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}
